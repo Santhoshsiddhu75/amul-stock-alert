@@ -1,14 +1,14 @@
 {
   "https://shop.amul.com/en/product/amul-chocolate-whey-protein-34-g-or-pack-of-60-sachets": {
     "in_stock": true,
-    "quantity": 383,
-    "checked": "2026-12-12T03:41:53+05:30",
+    "quantity": 382,
+    "checked": "2026-12-12T03:47:56+05:30",
     "last_alert_date": "2026-12-11"
   },
   "https://shop.amul.com/en/product/amul-chocolate-whey-protein-34-g-or-pack-of-30-sachets": {
     "in_stock": true,
     "quantity": 481,
-    "checked": "2026-12-12T03:41:57+05:30",
+    "checked": "2026-12-12T03:48:00+05:30",
     "last_alert_date": "2026-11-30"
   }
 }
